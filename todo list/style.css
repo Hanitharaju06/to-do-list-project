@@ -1,0 +1,143 @@
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e8efff, #f8e8f1);
+  color: #26324a;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 60px 18px;
+}
+
+.container {
+  width: 100%;
+  max-width: 620px;
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 12px 35px rgba(30, 45, 80, 0.12);
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #778096;
+  margin-bottom: 28px;
+}
+
+form {
+  display: flex;
+  gap: 10px;
+}
+
+input {
+  min-width: 0;
+  flex: 1;
+  padding: 13px;
+  border: 1px solid #d8deea;
+  border-radius: 8px;
+  font-size: 16px;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  border-radius: 8px;
+  padding: 11px 14px;
+  background: #4b67d1;
+  color: white;
+  font-size: 14px;
+}
+
+button:hover {
+  opacity: 0.88;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 22px;
+}
+
+#count {
+  font-weight: bold;
+}
+
+.filters {
+  display: flex;
+  gap: 6px;
+}
+
+.filters button {
+  background: #edf0fa;
+  color: #34436b;
+}
+
+.filters button.selected {
+  background: #4b67d1;
+  color: white;
+}
+
+#list {
+  list-style: none;
+  padding: 0;
+  margin: 18px 0;
+}
+
+#list li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 13px 0;
+  border-bottom: 1px solid #edf0f5;
+}
+
+#list li span {
+  flex: 1;
+  overflow-wrap: anywhere;
+}
+
+#list li.done span {
+  text-decoration: line-through;
+  color: #8a92a3;
+}
+
+#list button[data-action="delete"] {
+  background: #e85c69;
+}
+
+#list button[data-action="toggle"] {
+  background: #279b78;
+}
+
+#clear-completed {
+  background: #35415c;
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 20px;
+  }
+
+  form {
+    flex-direction: column;
+  }
+
+  .toolbar {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+}
